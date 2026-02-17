@@ -1,0 +1,4 @@
+Entropy measures the disorder of a system in thermodynamics.
+Momentum is the product of mass and velocity.
+Newton's Second Law states that force equals mass times acceleration.
+The Second Law of Thermodynamics states that entropy of an isolated system always increases.
